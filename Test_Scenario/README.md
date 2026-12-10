@@ -7,10 +7,10 @@ Struktur simpel: setiap anggota punya folder sendiri berisi `scenarios.md` (daft
 ```
 Test_Scenario/
 ├─ README.md
-├─ m1/  scenarios.md + report.md
-├─ m2/  scenarios.md + report.md
-├─ m3/  scenarios.md + report.md
-├─ m4/  scenarios.md + report.md
+├─ Ferry Oksim Samanatatta/  scenarios.md + report.md
+├─ Brayn Kusuma Atmaja/      scenarios.md + report.md
+├─ Charlie Yen/              scenarios.md + report.md
+├─ Andy Yong Sudarso/        scenarios.md + report.md
 ├─ group/ scenarios.md + report.md
 └─ weekly-progress/
    ├─ week-01.md
@@ -22,10 +22,10 @@ Test_Scenario/
 
 | Member | Object | File | Status |
 |---|---|---|---|
-| `m1` | Frontend / Backend / API | `m1/scenarios.md` | TBD |
-| `m2` | Frontend / Backend / API | `m2/scenarios.md` | TBD |
-| `m3` | Frontend / Backend / API | `m3/scenarios.md` | TBD |
-| `m4` | Frontend / Backend / API | `m4/scenarios.md` | TBD |
+| `m1` | Frontend / Backend / API | `Ferry Oksim Samanatatta/scenarios.md` | TBD |
+| `m2` | Frontend / Backend / API | `Brayn Kusuma Atmaja/scenarios.md` | TBD |
+| `m3` | Frontend / Backend / API | `Charlie Yen/scenarios.md` | TBD |
+| `m4` | Frontend / Backend / API | `Andy Yong Sudarso/scenarios.md` | TBD |
 
 ## 3. Status Scenario Besar (5 per kelompok)
 
