@@ -14,7 +14,7 @@ Catatan keputusan teknis dan akademik. Setiap keputusan yang memengaruhi deliver
 | ID | Topic | Decision | Status | Owner | Date | Rationale / Source |
 |---|---|---|---|---|---|---|
 | D-01 | Nama folder deliverable | Gunakan `Deliverable/` (bukan `Delivarable/`) dan nomori subfolder `0`–`6` | Accepted | `<slug>` | `<YYYY-MM-DD>` | Konsistensi penamaan dan urutan pengerjaan |
-| D-02 | SUT / case study | `<TBD>` | Proposed | `<slug>` | `<YYYY-MM-DD>` | Harus dipilih sebelum scenario dibuat |
+| D-02 | SUT / case study | SUT = ERPNext (Frappe). Live demo `https://erpnext-demo.frappe.cloud` dipakai untuk pengujian Frontend/UI dengan Playwright. Source `https://github.com/frappe/erpnext` dipakai sebagai referensi kode Python/backend dan logika validasi. Versi/commit source belum di-pin. | Accepted | `m2` | 2026-12-03 | Disetujui dosen pada 2026-12-03; menjawab `BACKLOG.md` Q-02 |
 | D-03 | Interpretasi kuota scenario | Sementara: 5 scenario per test object per anggota (15/anggota, 60 total) | Proposed | `<slug>` | `<YYYY-MM-DD>` | Mengikuti bunyi `SOAL.md` §7; perlu konfirmasi dosen |
 | D-04 | Pemetaan test level | Frontend: unit + system; Backend: unit + integration; API: integration + system; tambah acceptance scenario | Proposed | `<slug>` | `<YYYY-MM-DD>` | `TESTING-PRINCIPLES.md` §4 dan requirement `SOAL.md` §7 |
 | D-05 | Tool frontend | Playwright | Proposed | `<slug>` | `<YYYY-MM-DD>` | Modern browser E2E, mendukung CI |
@@ -24,7 +24,7 @@ Catatan keputusan teknis dan akademik. Setiap keputusan yang memengaruhi deliver
 | D-09 | Branch strategy | `main` + feature branch + pull request review | Proposed | `<slug>` | `<YYYY-MM-DD>` | Review PR = static testing |
 | D-10 | Lokasi evidence | Evidence terkurasi di `Deliverable/*/evidence/`; report generated masuk `.gitignore` | Proposed | `<slug>` | `<YYYY-MM-DD>` | Repo tetap ringan, bukti penilaian tetap lengkap |
 | D-11 | Format Test Case ID | `TC-<OBJECT>-<LEVEL>-<SLUG>-<NN>` contoh `TC-FE-U-M1-01` | Accepted | `<slug>` | `<YYYY-MM-DD>` | Memudahkan atribusi dan traceability |
-| D-12 | Penamaan file scenario per anggota | `Deliverable/1.Test_Scenario/scenarios/<slug>.md` | Accepted | `<slug>` | `<YYYY-MM-DD>` | Memudahkan penilaian kontribusi per anggota |
+| D-12 | Penamaan file scenario per anggota | Scenario per anggota di `Test_Scenario/<nama lengkap>/scenarios.md`. Bukti eksekusi di `Deliverable/<nama lengkap>/evidence/` (sesuai D-10). | Accepted | `m2` | 2026-12-10 | Memudahkan penilaian kontribusi per anggota. Menggantikan path `Deliverable/1.Test_Scenario/scenarios/<slug>.md` yang tidak cocok dengan struktur repo. |
 | D-13 | AI Use Declaration | Isi form resmi BINUS dan sinkronkan dengan `Docs/AI-USE-DECLARATION.md` | Proposed | `<slug>` | `<YYYY-MM-DD>` | Wajib menurut `SOAL.md` §4.3 |
 
 ## How to add a decision

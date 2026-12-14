@@ -7,7 +7,7 @@ Daftar pertanyaan yang belum terjawab dan pekerjaan yang belum dijadwalkan. Seti
 | ID | Question | Why it matters | Owner | Due | Status | Resolution |
 |---|---|---|---|---|---|---|
 | Q-01 | Apakah 5 scenario dihitung per test object per anggota (15/anggota) atau 5 total per anggota? | Menentukan jumlah scenario dan beban kerja | `<slug>` | Sebelum D1 | Open | |
-| Q-02 | SUT / case study apa yang dipakai dan versi mana yang di-pin? | Semua test harus mengarah ke versi SUT yang sama | `<slug>` | Sebelum D1 | Open | |
+| Q-02 | SUT / case study apa yang dipakai dan versi mana yang di-pin? | Semua test harus mengarah ke versi SUT yang sama | `<slug>` | Sebelum D1 | Closed | SUT = ERPNext. Frontend: live demo `https://erpnext-demo.frappe.cloud`. Referensi kode: `https://github.com/frappe/erpnext`. Versi/commit belum di-pin (lihat DECISIONS D-02). |
 | Q-03 | Apakah `Deliverable/0.Project_Setup` perlu disubmit terpisah atau hanya dokumen internal? | Menentukan format report progress awal | `<slug>` | Sebelum D1 | Open | |
 | Q-04 | Apakah acceptance test wajib punya scenario contoh? | Rubrik meminta "setiap test level" | `<slug>` | Sebelum D1 | Open | |
 | Q-05 | Tool bug tracker apa yang dipakai (GitHub Issues, Jira, Trello, spreadsheet)? | Criterion 4 membutuhkan real case dari tracker sendiri | `<slug>` | Sebelum D4/D5 | Open | |
