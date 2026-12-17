@@ -23,3 +23,19 @@
 ## Catatan
 
 - `<catatan / kesimpulan>`
+
+---
+
+## Cara Menjalankan Tes (per unit test)
+
+Jalankan dari folder `erpnext-tests` menggunakan pytest di dalam venv. Tanpa flag `--html`, sehingga file evidence tidak berubah.
+
+| Unit test | Perintah |
+|---|---|
+| TC-A-U1 | `.\venv\Scripts\pytest "tests\Andy Yong Sudarso\test_a_u1.py" -v -s` |
+| TC-A-U2 | `.\venv\Scripts\pytest "tests\Andy Yong Sudarso\test_a_u2.py" -v -s` |
+| TC-A-U3 | `.\venv\Scripts\pytest "tests\Andy Yong Sudarso\test_a_u3.py" -v -s` |
+| TC-A-U4 | `.\venv\Scripts\pytest "tests\Andy Yong Sudarso\test_a_u4.py" -v -s` |
+| TC-A-U5 | `.\venv\Scripts\pytest "tests\Andy Yong Sudarso\test_a_u5.py" -v -s` |
+
+Catatan: `-s` menampilkan baris `[STEP]` dan `[INDICATOR]`. Hapus `-s` jika tidak diperlukan.
